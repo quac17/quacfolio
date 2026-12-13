@@ -75,6 +75,105 @@ window.SITE = {
   // Personal projects shown on the site. Copy a block to add another.
   projects: [
     {
+      slug: '5w1h-history-distill',
+      name: '5W1H History Distill Database',
+      date: '2026-12',
+      url: '/',
+      image: 'assets/img/5W1H.png',
+      color: '#365314',
+      action: {},
+      stack: ['Research', 'LLM', 'ML', 'Postgres', 'GraphDB', 'Neo4j', 'Embedding', 'Python', 'Pytorch', 'Google Colab', 'Hugging Face', 'Transformers'],
+      summary: {
+        vi: 'Dự án nghiên cứu về trích xuất và lưu trữ và truy xuất tư liệu lịch sử dựa trên 5W1H. Xây dựng một hệ thống cơ sở dữ liệu lịch sử truy xuất dựa trên các thực thể và quan hệ.',
+        en: 'Research project on extracting and storing and retrieving historical documents based on 5W1H. Building a historical database retrieval system based on entities and relationships.',
+        ja: '5W1Hに基づいて歴史的文書を抽出、保存、検索する研究プロジェクト。エンティティとリレーションシップに基づいて歴史的データベース検索システムを構築します。',
+      },
+      points: {
+        vi: [
+          'Trích xuất tư liệu lịch sử theo khung 5W1H',
+          'Lưu trữ thực thể và quan hệ trên Postgres và GraphDB',
+          'Truy xuất cơ sở dữ liệu lịch sử theo thực thể và quan hệ',
+        ],
+        en: [
+          'Extract historical documents using the 5W1H frame',
+          'Store entities and relationships on Postgres and GraphDB',
+          'Retrieve the historical database by entities and relationships',
+        ],
+        ja: [
+          '5W1Hの枠組みで歴史資料を抽出',
+          'PostgresとGraphDBにエンティティと関係を保存',
+          'エンティティと関係から歴史データベースを検索',
+        ],
+      },
+    },
+    {
+      slug: 'tiengtrung365',
+      name: 'Tiengtrung365',
+      date: '2026-11',
+      url: 'https://tiengtrung365vn.com/',
+      image: 'assets/img/Chinese_learn.png',
+      color: '#b45309',
+      action: { vi: 'Mở trang', en: 'Open site', ja: 'サイトを開く' },
+      stack: ['NextJS', 'NestJS', 'TypeScript', 'PostgreSQL', 'Docker', 'GCP', 'Cloudflare', 'CI/CD', 'Github Actions'],
+      summary: {
+        vi: 'Trang web học tiếng trung qua video, có chế độ lưu trữ video cho giáo viên và học sinh.',
+        en: 'Web learning platform for Chinese language through video, with storage mode for teachers and students.',
+        ja: 'ビデオを通じて中国語を学ぶプラットフォーム。教師と学生のための保存モードを備えています。',
+      },
+      points: {
+        vi: [
+          'Học tiếng Trung qua video',
+          'Lưu trữ video cho giáo viên và học sinh',
+          'Triển khai trên GCP với Docker và CI/CD',
+        ],
+        en: [
+          'Learn Chinese through video',
+          'Video storage for teachers and students',
+          'Deployed on GCP with Docker and CI/CD',
+        ],
+        ja: [
+          '動画で中国語を学ぶ',
+          '教師と学生向けの動画保存',
+          'GCP上でDockerとCI/CDにより公開',
+        ],
+      },
+    },
+    {
+      slug: 'Vision_guard/Vision_guard_Edge',
+      name: 'Vision Guard / Vision Guard Edge',
+      date: '2026-04',
+      url: 'https://github.com/quac17/Vision_guard',
+      image: 'assets/img/face.png',
+      color: '#c2410c',
+      action: { vi: 'Github', en: 'Github', ja: 'Github' },
+      stack: ['Python', 'FastAPI', 'Computer Vision', 'Face Recognition', 'Edge AI', 'AIoT', 'Image Embedding'],
+      summary: {
+        vi: 'Hệ thống AIoT điểm danh xe buýt trường học nhẹ, chi phí thấp bao gồm: Hệ thống quản lý, backend điều phối, và Edge camera nhân diện khuôn mặt học sinh trực tiếp tại xe buýt.',
+        en: 'Lightweight AIoT system for bus attendance, low cost including: Management system, backend dispatching, and Edge camera for face recognition of students directly on the bus.',
+        ja: 'バス出席管理システム、低コストのAIoTシステムで、管理システム、バックエンドの配車、およびエッジカメラによる学生の顔認識を含みます。',
+      },
+      points: {
+        vi: [
+          'Hệ thống quản lý điểm danh trên xe buýt',
+          'Edge AI nhận diện khuôn mặt trực tiếp trên xe',
+          'Mã hóa dữ liệu, bảo mật thông tin hai đầu',
+          'Mô hình nhẹ, chi phí thấp',
+        ],
+        en: [
+          'Management system for bus attendance',
+          'Edge AI for face recognition directly on the bus',
+          'Data encryption, secure two-way communication',
+          'Lightweight model, low cost',
+        ],
+        ja: [
+          'バス出席管理システム',
+          'エッジAIによる学生の顔認識',
+          'データ暗号化, 安全な双方向通信',
+          '軽量モデル, 低コスト',
+        ],
+      },
+    },
+    {
       slug: 'ECG_process',
       name: 'ECG Process',
       date: '2025-11',
@@ -135,73 +234,6 @@ window.SITE = {
           '顧客情報フィールドの価値を評価するMLモデル',
           'シンプルな処理、20/120の情報フィールドのみ選択',
           'デフォルトの可能性を予測し、貸付の可否を判断するのに役立ちます。',
-        ],
-      },
-    },
-    {
-      slug: 'Vision_guard/Vision_guard_Edge',
-      name: 'Vision Guard / Vision Guard Edge',
-      date: '2026-04',
-      url: 'https://github.com/quac17/Vision_guard',
-      image: 'assets/img/face.png',
-      color: '#c2410c',
-      action: { vi: 'Github', en: 'Github', ja: 'Github' },
-      stack: ['Python', 'FastAPI', 'Computer Vision', 'Face Recognition', 'Edge AI', 'AIoT', 'Image Embedding'],
-      summary: {
-        vi: 'Hệ thống AIoT điểm danh xe buýt trường học nhẹ, chi phí thấp bao gồm: Hệ thống quản lý, backend điều phối, và Edge camera nhân diện khuôn mặt học sinh trực tiếp tại xe buýt.',
-        en: 'Lightweight AIoT system for bus attendance, low cost including: Management system, backend dispatching, and Edge camera for face recognition of students directly on the bus.',
-        ja: 'バス出席管理システム、低コストのAIoTシステムで、管理システム、バックエンドの配車、およびエッジカメラによる学生の顔認識を含みます。',
-      },
-      points: {
-        vi: [
-          'Hệ thống quản lý điểm danh trên xe buýt',
-          'Edge AI nhận diện khuôn mặt trực tiếp trên xe',
-          'Mã hóa dữ liệu, bảo mật thông tin hai đầu',
-          'Mô hình nhẹ, chi phí thấp',
-        ],
-        en: [
-          'Management system for bus attendance',
-          'Edge AI for face recognition directly on the bus',
-          'Data encryption, secure two-way communication',
-          'Lightweight model, low cost',
-        ],
-        ja: [
-          'バス出席管理システム',
-          'エッジAIによる学生の顔認識',
-          'データ暗号化, 安全な双方向通信',
-          '軽量モデル, 低コスト',
-        ],
-      },
-    },
-    {
-      slug: 'food-moo-duu',
-      name: 'Food Moo Duu',
-      date: '2026-06',
-      url: 'https://github.com/quac17/food-moo-duu',
-      image: 'assets/img/foo-moo-doo.jpeg',
-      color: '#c2410c',
-      action: { vi: 'Github', en: 'Github', ja: 'Github' },
-      stack: ['Python', 'Chatbot', 'LLM', 'Semantic Analysis', 'Rule-based', 'Reforcement Learning'],
-      summary: {
-        vi: 'Là bò, sáng phải rống. Là người, sống phải ráng.',
-        en: 'If be a cow, moo. If be a person, move.',
-        ja: '牛なら、鳴く。人なら、動く。',
-      },
-      points: {
-        vi: [
-          'Chat bot AI vui nhộn để hỏi hôm nay ăn gì',
-          'Đoán ý theo ý định và sắc thái cảm xúc trong câu nói của người hỏi. Và theo những câu hỏi trước ',
-          'Chạy hoàn toàn local, không cần mô hình bên ngoài'
-        ],
-        en: [
-          'AI chat bot to ask what to eat today',
-          'Guess the intention and emotional tone of the person asking, based on previous questions, and the context of the conversation',
-          'Run completely locally, no need for external models',
-        ],
-        ja: [
-          'AIチャットボットを使用して、今日の食事を尋ねる',
-          '質問者の意図と感情のトーンを推測し、前の質問と会話のコンテキストに基づいて推測します',
-          'ローカルで完全に実行され、外部モデルは不要です',
         ],
       },
     },
@@ -357,9 +389,9 @@ window.SITE = {
 
   // Static <title> and social cards. {name} in strings is filled with profile.name.
   meta: {
-    description: 'Trần Việt Hoàng, Fullstack Software Engineer.',
-    ogDescription: 'Portfolio của Trần Việt Hoàng, Fullstack Software Engineer.',
-    portfolioDescription: 'Portfolio của Trần Việt Hoàng, Fullstack Software Engineer.',
+    description: 'Trần Việt Hoàng, Software Engineer.',
+    ogDescription: 'Portfolio của Trần Việt Hoàng, Software Engineer.',
+    portfolioDescription: 'Portfolio của Trần Việt Hoàng, Software Engineer.',
     ogImage: 'assets/img/ECG_process.png',
   },
 
@@ -367,7 +399,7 @@ window.SITE = {
   heroCode: {
     filename: 'profile.ts',
     constName: 'developer',
-    role: 'Fullstack Software Engineer',
+    role: 'Software Engineer',
     builds: ['web apps', 'mobile apps', 'ML tools'],
     stack: ['TypeScript', 'Python', 'Flutter'],
   },
@@ -394,7 +426,7 @@ window.SITE = {
       },
       {
         label: { vi: 'Tiếng Anh:', en: 'English:', ja: '英語：' },
-        value: { vi: 'Sử dụng tốt', en: 'Good working proficiency', ja: '良い仕事の能力' },
+        value: { vi: 'Tương đương B2', en: 'Equivalent to B2', ja: 'B2相当' },
       },
     ],
     degree: [
@@ -436,9 +468,9 @@ window.SITE = {
         date: { vi: '10/2023 – Hiện tại', en: '10/2023 – Present', ja: '2023/10 – 現在' },
         company: { vi: 'GMO FinacialSystem Vietnam', en: 'GMO FinacialSystem Vietnam', ja: 'GMO FinacialSystem Vietnam' },
         note: {
-          vi: 'Fullstack developer, phát triển sản phẩm IT ở nhiều dự án và role khác nhau',
-          en: 'Fullstack developer, developing IT products in many projects and different roles',
-          ja: 'フルスタック開発者、IT製品を多くのプロジェクトで開発し、異なるロールを担当します',
+          vi: 'Software engineer, phát triển sản phẩm IT ở nhiều dự án và role khác nhau',
+          en: 'Software engineer, developing IT products in many projects and different roles',
+          ja: 'ソフトウェアエンジニア、IT製品を多くのプロジェクトで開発し、異なるロールを担当します',
         },
         projects: [
           {
@@ -479,9 +511,9 @@ window.SITE = {
           },
         ],
         duties: {
-          vi: ['Đảm nhiệm vị trí fullstack developer, phát triển sản phẩm IT ở nhiều dự án và role khác nhau'],
-          en: ['Responsible for the fullstack developer position, developing IT products in many projects and different roles'],
-          ja: ['フルスタック開発者の立場で、IT製品を多くのプロジェクトで開発し、異なるロールを担当します'],
+          vi: ['Đảm nhiệm vị trí software engineer, phát triển sản phẩm IT ở nhiều dự án và role khác nhau'],
+          en: ['Responsible for the software engineer position, developing IT products in many projects and different roles'],
+          ja: ['ソフトウェアエンジニアの立場で、IT製品を多くのプロジェクトで開発し、異なるロールを担当します'],
         },
         stack: ['TypeScript', 'ReactJS', 'NextJS', 'NestJS', 'Flutter', 'PostgreSQL', 'Docker', 'Go', 'AWS', 'Terraform'],
       },
@@ -544,26 +576,26 @@ window.SITE = {
     ],
     personalProjects: [
       {
-        name: 'ECG Process',
-        url: 'https://github.com/quac17/ECG_process',
-        kind: { vi: '2025', en: '2025', ja: '2025' },
+        name: '5W1H History Distill Database',
+        url: '',
+        kind: { vi: '2026 ~', en: '2026 ~', ja: '2026 ~' },
         summary: {
-          vi: 'Mô hình ML trích xuất và phân tích tín hiệu điện tim (ECG). Qua đó phát hiện bất thường trong nhịp tim và nguy cơ bị loạn nhịp tim.',
-          en: 'ML model to extract and analyze ECG signal. Through this, we can detect abnormalities in the heart rate and the risk of arrhythmia.',
-          ja: 'ECG信号を抽出し、分析するMLモデル。これにより、心拍の異常や心拍数のリスクを検出できます。',
+          vi: 'Dự án nghiên cứu về trích xuất và lưu trữ và truy xuất tư liệu lịch sử dựa trên 5W1H. Xây dựng một hệ thống cơ sở dữ liệu lịch sử truy xuất dựa trên các thực thể và quan hệ.',
+          en: 'Research project on extracting and storing and retrieving historical documents based on 5W1H. Building a historical database retrieval system based on entities and relationships.',
+          ja: '5W1Hに基づいて歴史的文書を抽出、保存、検索する研究プロジェクト。エンティティとリレーションシップに基づいて歴史的データベース検索システムを構築します。',
         },
-        stack: ['Python', 'NumPy', 'Pandas', 'Matplotlib', 'Scipy', 'Pathlib'],
+        stack: ['Research', 'LLM', 'ML', 'Postgres', 'GraphDB', 'Neo4j', 'Embedding', 'Python', 'Pytorch', 'Google Colab', 'Hugging Face', 'Transformers'],
       },
       {
-        name: 'Credit Risking',
-        url: 'https://github.com/quac17/credit_risking',
-        kind: { vi: '2025', en: '2025', ja: '2025' },
+        name: 'Tiengtrung365',
+        url: 'https://tiengtrung365vn.com/',
+        kind: { vi: '2026 ~', en: '2026 ~', ja: '2026 ~' },
         summary: {
-          vi: 'Mô hình ML đơn giản, đánh giá giá trị của các trường thông tin của khách hàng và phân rủi ro tín dụng. Qua đó hỗ trợ ra quyết định có nên cho vay hay không.',
-          en: 'Simple ML model to evaluate the value of customer information fields and classify credit risk. Through this, we can support the decision to grant or not to grant a loan.',
-          ja: '顧客情報フィールドの価値を評価し、信用リスクを分類するシンプルなMLモデル。これにより、貸付の可否を判断するのに役立ちます。',
+          vi: 'Trang web học tiếng trung qua video, có chế độ lưu trữ video cho giáo viên và học sinh.',
+          en: 'Web learning platform for Chinese language through video, with storage mode for teachers and students.',
+          ja: 'ビデオを通じて中国語を学ぶプラットフォーム。教師と学生のための保存モードを備えています。',
         },
-        stack: ['Docker', 'Python', 'Machine Learning', 'Information Value', 'Weight of Evidence', 'Mathplotlib'],
+        stack: ['NextJS', 'NestJS', 'TypeScript', 'PostgreSQL', 'Docker', 'GCP', 'Cloudflare', 'CI/CD', 'Github Actions'],
       },
       {
         name: 'Vision Guard / Vision Guard Edge',
@@ -577,16 +609,17 @@ window.SITE = {
         stack: ['Python', 'FastAPI', 'Computer Vision', 'Face Recognition', 'Edge AI', 'AIoT', 'Image Embedding'],
       },
       {
-        name: 'Food Moo Duu',
-        url: 'https://github.com/quac17/food-moo-duu',
-        kind: { vi: '2026', en: '2026', ja: '2026' },
+        name: 'ECG Process',
+        url: 'https://github.com/quac17/ECG_process',
+        kind: { vi: '2025', en: '2025', ja: '2025' },
         summary: {
-          vi: 'Chat bot AI vui nhộn để hỏi hôm nay ăn gì.',
-          en: 'AI chat bot to ask what to eat today.',
-          ja: '今日の食事を尋ねるAIチャットボット。',
+          vi: 'Mô hình ML trích xuất và phân tích tín hiệu điện tim (ECG). Qua đó phát hiện bất thường trong nhịp tim và nguy cơ bị loạn nhịp tim.',
+          en: 'ML model to extract and analyze ECG signal. Through this, we can detect abnormalities in the heart rate and the risk of arrhythmia.',
+          ja: 'ECG信号を抽出し、分析するMLモデル。これにより、心拍の異常や心拍数のリスクを検出できます。',
         },
-        stack: ['Python', 'Chatbot', 'LLM', 'Semantic Analysis', 'Rule-based', 'Reforcement Learning'],
+        stack: ['Python', 'NumPy', 'Pandas', 'Matplotlib', 'Scipy', 'Pathlib'],
       },
+      
     ],
     education: [
       {
